@@ -1,0 +1,14 @@
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\bin\Debug\net9.0\PROTOTYPE.exe
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\bin\Debug\net9.0\PROTOTYPE.deps.json
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\bin\Debug\net9.0\PROTOTYPE.runtimeconfig.json
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\bin\Debug\net9.0\PROTOTYPE.dll
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\bin\Debug\net9.0\PROTOTYPE.pdb
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.AssemblyInfoInputs.cache
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.AssemblyInfo.cs
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.csproj.CoreCompileInputs.cache
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.dll
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\refint\PROTOTYPE.dll
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.pdb
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\PROTOTYPE.genruntimeconfig.cache
+C:\Users\ferna\Videos\Patrones\PROTOTYPE\obj\Debug\net9.0\ref\PROTOTYPE.dll

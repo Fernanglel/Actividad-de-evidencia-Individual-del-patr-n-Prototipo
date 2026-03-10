@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PROTOTYPE/1.0.0": {
+        "runtime": {
+          "PROTOTYPE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PROTOTYPE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
